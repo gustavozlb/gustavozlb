@@ -8,9 +8,8 @@ Sou Técnico de Desenvolvimento de Sistemas, e atualmente matriculado no curso d
 
 ### 🚀 Projetos em Destaque
 - [Sistema de Gerenciamento de uma Pizzaria](https://github.com/gustavozlb/-Pizzaria-Web-) – Aplicação fullstack com Spring Boot e Java.
-- [Java RESTful API para loja de jogos](https://github.com/gustavozlb/santander-dev-week-2023) – API feita por mim.
-- [Loja via Tkinter](https://github.com/gustavozlb/Tkinter-Sa) – Trabalho em que eu e minha equipe criamos uma loja.
-
+- [Quizz Angular](https://dio-angular-quiz.web.app/) – Quizz Feito por mim para a DIO
+- [PSN Store](https://github.com/gustavozlb/dio-angular-psn-store-clone) – Projeto Feito para a DIO onde recriei a ps-store de forma básica utilizando angular
 
 ## 🛠️ Tecnologias que já utilizei
 
