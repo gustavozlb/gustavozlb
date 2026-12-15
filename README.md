@@ -8,7 +8,7 @@ Sou Técnico de Desenvolvimento de Sistemas, e atualmente matriculado no curso d
 
 ### 🚀 Projetos em Destaque
 - [Sistema de Gerenciamento de uma Pizzaria](https://github.com/gustavozlb/-Pizzaria-Web-) – Aplicação fullstack com Spring Boot e Java.
-- [Quizz Angular](https://dio-angular-quiz.web.app/) – Quizz Feito por mim para a DIO
+- [Quizz Angular](https://github.com/gustavozlb/dio-angular-blog) – Quizz Feito por mim para a DIO
 - [PSN Store](https://github.com/gustavozlb/dio-angular-psn-store-clone) – Projeto Feito para a DIO onde recriei a ps-store de forma básica utilizando angular
 
 ## 🛠️ Tecnologias que já utilizei
